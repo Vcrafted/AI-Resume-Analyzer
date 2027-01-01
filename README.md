@@ -1,5 +1,7 @@
 # AI Resume Analyzer
 
+[Open the live app](https://ai-resume-analyzer-no9nuosi8uhemv3auaxsvh.streamlit.app/)
+
 This project is being built one feature at a time. It uploads a PDF or DOCX
 resume and lets you provide a job description either by pasting text or
 uploading a PDF or DOCX. It extracts the text and shows an exact-word
